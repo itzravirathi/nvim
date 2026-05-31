@@ -1,5 +1,18 @@
 # nvim config
 
+## Prerequisites
+
+- **Neovim** 0.12+
+- **Git** — required by lazy.nvim and lazygit
+- **Make** — for building telescope-fzf-native
+- **Nerd Font** — config uses `BlexMono Nerd Font Mono` for icons
+- **Lazygit** — optional, for `<space>gg`
+- **Java 17+** — for JDTLS Java LSP (Java 21 path configured)
+- **Node.js** — for LSP servers (jsonls, yamlls, etc.) via Mason
+- **Python 3** — for some LSP tools
+
+> LSP servers (`lua_ls`, `lemminx`, `yamlls`, `jsonls`, `jdtls`) are auto-installed via [Mason](https://github.com/williamboman/mason.nvim). Ensure the required runtimes (Java, Node.js, Python) are available on your `PATH`.
+
 ## Plugins & Features
 
 - **Colorscheme**: gruvbox-material
